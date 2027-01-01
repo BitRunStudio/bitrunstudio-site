@@ -1,184 +1,67 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BitRun Studio | Indie Game Development Studio</title>
-  <style>
-    :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --border: #334155;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      display: flex;
-      flex-direction: column;
-      min-height: 100vh;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 780px;
-      margin: 0 auto;
-      padding: 24px 20px;
-    }
-
-    header {
-      padding: 64px 0 40px;
-      text-align: center;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .badge {
-      display: inline-block;
-      padding: 4px 12px;
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      background: rgba(56, 189, 248, 0.12);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      border-radius: 999px;
-      margin-bottom: 16px;
-    }
-
-    h1 {
-      font-size: 2.5rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-bottom: 12px;
-    }
-
-    .subtitle {
-      color: var(--muted);
-      font-size: 1.05rem;
-      max-width: 520px;
-      margin: 0 auto;
-    }
-
-    main {
-      flex: 1;
-      padding: 40px 0;
-      display: grid;
-      gap: 24px;
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 28px;
-    }
-
-    .card h2 {
-      font-size: 1.2rem;
-      margin-bottom: 12px;
-      color: var(--accent);
-    }
-
-    .card p {
-      color: #cbd5e1;
-      font-size: 0.96rem;
-    }
-
-    .contact-link {
-      display: inline-block;
-      margin-top: 12px;
-      color: var(--text);
-      text-decoration: none;
-      font-weight: 600;
-      padding: 10px 18px;
-      border-radius: 8px;
-      background: #0284c7;
-      transition: background 0.2s;
-    }
-
-    .contact-link:hover {
-      background: #0369a1;
-    }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 28px 0 40px;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    .footer-grid {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .footer-links {
-      margin-top: 10px;
-    }
-
-    .footer-links a {
-      color: var(--muted);
-      text-decoration: underline;
-      margin-right: 16px;
-    }
-
-    .footer-links a:hover {
-      color: var(--text);
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BitRun Studio | 비트런스튜디오</title>
+<meta name="description" content="비트런스튜디오는 모바일 게임을 만드는 한국의 개인 개발사입니다.">
+<link rel="canonical" href="https://bitrunstudio.com/">
+<style>
+:root{--paper:#f6efdf;--ink:#2b2620;--soft:#6a6054;--teal:#1b605b;--brass:#a97b2f;--line:#d9ccb0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);line-height:1.75;word-break:keep-all;overflow-wrap:anywhere;
+font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+a{color:var(--teal);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.bar{height:8px;background:var(--teal);border-bottom:3px solid var(--brass)}
+header{padding:56px 0 32px}
+h1{font-size:2.4rem;line-height:1.25;margin:0;color:var(--teal)}
+.ko{margin:4px 0 0;color:var(--soft)}
+section{padding:28px 0;border-top:1px solid var(--line)}
+h2{font-size:1.2rem;line-height:1.4;margin:0 0 8px}
+p{margin:0 0 12px}
+[lang=en]{color:var(--soft)}
+dl{display:grid;grid-template-columns:10em 1fr;gap:6px 16px;margin:0}
+dt{color:var(--soft)}dd{margin:0}
+ul{margin:0;padding-left:1.2em}li{margin:4px 0}
+footer{border-top:1px solid var(--line);padding:24px 0 48px;color:var(--soft);font-size:.92rem}
+@media(max-width:560px){h1{font-size:2rem}dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:12px}}
+</style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="badge">Indie Game Studio</div>
-      <h1>BitRun Studio</h1>
-      <p class="subtitle">
-        Crafting creative pixel-art and indie games for PC and mobile platforms.
-      </p>
-    </header>
-
-    <main>
-      <section class="card">
-        <h2>About</h2>
-        <p>
-          BitRun Studio is an independent game development studio based in Goyang-si, South Korea.
-          We are currently working on our upcoming title and will share more details soon.
-        </p>
-      </section>
-
-      <section class="card">
-        <h2>Contact</h2>
-        <p>
-          For business inquiries, press, or player support, please reach out via email.
-        </p>
-        <a class="contact-link" href="mailto:bitrunstudio@gmail.com">bitrunstudio@gmail.com</a>
-      </section>
-    </main>
-
-    <footer>
-      <div class="footer-grid">
-        <div><strong>BitRun Studio (비트런스튜디오)</strong> | CEO: Jun Mu Yoo</div>
-        <div>Business Registration No.: 246-67-00763</div>
-        <div>Address: 409-ho, 4F, 15 Jeongbalsan-ro, Ilsandong-gu, Goyang-si, Gyeonggi-do, 10403, Republic of Korea</div>
-        <div class="footer-links">
-          <a href="privacy.html">Privacy Policy</a>
-        </div>
-        <div style="margin-top: 8px;">© 2026 BitRun Studio. All rights reserved.</div>
-      </div>
-    </footer>
-  </div>
+<div class="bar"></div>
+<div class="wrap">
+<header>
+<h1>BitRun Studio</h1>
+<p class="ko">비트런스튜디오</p>
+</header>
+<main>
+<section>
+<h2>소개</h2>
+<p>비트런스튜디오는 모바일 게임을 만드는 개인 개발사입니다.</p>
+<p lang="en">BitRun Studio is an independent mobile game developer based in Goyang-si, South Korea.</p>
+</section>
+<section>
+<h2>만들고 있는 게임</h2>
+<p>첫 모바일 게임을 안드로이드용으로 만들고 있습니다. 준비가 되면 이곳에서 소개하겠습니다.</p>
+<p lang="en">Our first mobile game is in development for Android. We will introduce it here when it is ready.</p>
+</section>
+<section>
+<h2>문의 <span lang="en">Contact</span></h2>
+<p><a href="mailto:bitrunstudio@gmail.com">bitrunstudio@gmail.com</a></p>
+</section>
+<section>
+<h2>사업자 정보 <span lang="en">Company</span></h2>
+<dl>
+<dt>상호 <span lang="en">Name</span></dt><dd>BitRun Studio (비트런스튜디오)</dd>
+<dt>대표 <span lang="en">CEO</span></dt><dd>Jun Mu Yoo</dd>
+<dt>사업자등록번호 <span lang="en">Business Registration No.</span></dt><dd>246-67-00763</dd>
+<dt>주소 <span lang="en">Address</span></dt><dd>409-ho, 4F, 15 Jeongbalsan-ro, Ilsandong-gu, Goyang-si, Gyeonggi-do, 10403, Republic of Korea</dd>
+</dl>
+</section>
+</main>
+<footer><a href="privacy.html">개인정보처리방침 <span lang="en">Privacy Policy</span></a><br>© 2027 BitRun Studio</footer>
+</div>
 </body>
 </html>
